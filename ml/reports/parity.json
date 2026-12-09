@@ -1,0 +1,5 @@
+{
+  "images": 20,
+  "matching_top1": 20,
+  "max_absolute_logit_difference": 1.0251998901367188e-05
+}

@@ -1,0 +1,45 @@
+# Secrets (only the example is committed)
+.env
+.env.*
+!.env.example
+
+# Datasets and generated image collections
+/data/raw/
+/ml/pashubreed-results/
+/data/processed/
+/data/realworld_test/
+/realworld_test/
+
+# Model binaries; small JSON metadata remains trackable
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/backend/models/*
+/backend/private/
+!/backend/models/.gitkeep
+!/backend/models/*.json
+
+# Python environments, caches, reports
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Frontend dependencies and generated output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Local operating-system files
+.DS_Store
+Thumbs.db

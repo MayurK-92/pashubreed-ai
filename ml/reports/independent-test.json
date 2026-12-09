@@ -1,0 +1,280 @@
+{
+  "source": "D",
+  "manifest_sha256": "f6c4625e76f22e9706f4a5e63ea2805238706eb0df6615334c478fcb93172934",
+  "artifact_sha256": {
+    "model.onnx": "a93e39320d15dca304dc616f785015fafa07dc3a2f5e421f2bd17de489d2c569",
+    "labels.json": "6d55ce06b605b105bf05a41e054f52e210d8ecc9e74ad1eae696c7c22873b071",
+    "model_card.json": "93aaa1de9aff1238261bb6061247cc7bd12bf9a5f99402c1ab77b6c7ae89c155"
+  },
+  "total": 2313,
+  "supported": 135,
+  "unsupported": 2178,
+  "supported_top1": 0.562962962962963,
+  "supported_top3": 0.9851851851851852,
+  "supported_answered": 100,
+  "supported_answered_correct": 62,
+  "unsupported_answered": 1328,
+  "all_bovine_gate_rejected": 33,
+  "confused_pairs": [
+    [
+      [
+        "murrah",
+        "nili_ravi"
+      ],
+      33
+    ],
+    [
+      [
+        "murrah",
+        "jaffarabadi"
+      ],
+      25
+    ],
+    [
+      [
+        "murrah",
+        "sahiwal"
+      ],
+      1
+    ]
+  ],
+  "per_class": {
+    "ayrshire": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "gir": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "holstein_friesian": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "jaffarabadi": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "kankrej": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "murrah": {
+      "precision": 1.0,
+      "recall": 0.5042016806722689,
+      "f1-score": 0.6703910614525139,
+      "support": 119.0
+    },
+    "nili_ravi": {
+      "precision": 0.05714285714285714,
+      "recall": 1.0,
+      "f1-score": 0.10810810810810811,
+      "support": 2.0
+    },
+    "red_sindhi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "sahiwal": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "umblachery": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "vechur": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.562962962962963,
+    "macro avg": {
+      "precision": 0.7930735930735932,
+      "recall": 0.8640183346065698,
+      "f1-score": 0.7798635608691474,
+      "support": 135.0
+    },
+    "weighted avg": {
+      "precision": 0.9810934744268077,
+      "recall": 0.562962962962963,
+      "f1-score": 0.6932796483634471,
+      "support": 135.0
+    }
+  },
+  "confusion_labels": [
+    "ayrshire",
+    "gir",
+    "holstein_friesian",
+    "jaffarabadi",
+    "kankrej",
+    "murrah",
+    "nili_ravi",
+    "red_sindhi",
+    "sahiwal",
+    "umblachery",
+    "vechur"
+  ],
+  "confusion": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      25,
+      0,
+      60,
+      33,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ]
+}

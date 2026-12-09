@@ -1,0 +1,315 @@
+[
+    {
+        "breed_id":  "ayrshire",
+        "name":  "Ayrshire",
+        "species":  "cattle",
+        "origin":  "Ayr, Scotland",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Red-brown and white patches",
+                       "Well-balanced udder"
+                   ],
+        "source":  "https://afs.mgcafe.uky.edu/extension/4-h-youth/dairy/discovery/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A Scottish dairy breed recognized by its contrasting red or brown and white markings."
+    },
+    {
+        "breed_id":  "brown_swiss",
+        "name":  "Brown Swiss",
+        "species":  "cattle",
+        "origin":  "Switzerland",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Solid light to dark brown coat",
+                       "Dark muzzle with a pale ring"
+                   ],
+        "source":  "https://afs.mgcafe.uky.edu/extension/4-h-youth/dairy/discovery/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A large Swiss dairy breed known for sturdy feet and legs."
+    },
+    {
+        "breed_id":  "gir",
+        "name":  "Gir",
+        "species":  "cattle",
+        "origin":  "Saurashtra, Gujarat",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Long drooping ears",
+                       "Convex forehead",
+                       "Curved horns",
+                       "Red or mottled coat"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy breed from western Gujarat, recognizable by its distinctive head and ears."
+    },
+    {
+        "breed_id":  "holstein_friesian",
+        "name":  "Holstein Friesian",
+        "species":  "cattle",
+        "origin":  "Netherlands and northern Germany",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Usually black-and-white patches",
+                       "Large dairy frame"
+                   ],
+        "source":  "https://afs.mgcafe.uky.edu/extension/4-h-youth/dairy/discovery/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A large dairy breed developed in northwestern Europe and selected for high milk volume."
+    },
+    {
+        "breed_id":  "jaffarabadi",
+        "name":  "Jaffarabadi",
+        "species":  "buffalo",
+        "origin":  "Saurashtra, Gujarat",
+        "primary_use":  "Milk and draught",
+        "traits":  [
+                       "Massive frame",
+                       "Dark coat",
+                       "Thick curved horns"
+                   ],
+        "source":  "https://beta.nddb.coop/wp-content/uploads/2025/11/Pashupalan_Nirdeshika_English_2024.pdf#page=124",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A heavy river buffalo from Gujarat, kept for milk and also used for draught work."
+    },
+    {
+        "breed_id":  "jersey",
+        "name":  "Jersey",
+        "species":  "cattle",
+        "origin":  "Jersey, Channel Islands",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Usually fawn or light brown",
+                       "Smaller frame than Holstein or Brown Swiss"
+                   ],
+        "source":  "https://afs.mgcafe.uky.edu/extension/4-h-youth/dairy/discovery/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A compact dairy breed known for milk rich in butterfat and protein."
+    },
+    {
+        "breed_id":  "kankrej",
+        "name":  "Kankrej",
+        "species":  "cattle",
+        "origin":  "Gujarat and Rajasthan",
+        "primary_use":  "Milk and draught",
+        "traits":  [
+                       "Silver-grey to darker grey coat",
+                       "Long upward-curving horns",
+                       "Pronounced hump"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dual-purpose cattle breed from western India, used for milk and field work."
+    },
+    {
+        "breed_id":  "murrah",
+        "name":  "Murrah",
+        "species":  "buffalo",
+        "origin":  "Haryana and Delhi",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Usually black",
+                       "Short tightly curled horns",
+                       "Deep body"
+                   ],
+        "source":  "https://beta.nddb.coop/wp-content/uploads/2025/11/Pashupalan_Nirdeshika_English_2024.pdf#page=124",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy buffalo from northern India with a deep body and distinctive curled horns."
+    },
+    {
+        "breed_id":  "nagori",
+        "name":  "Nagori",
+        "species":  "cattle",
+        "origin":  "Rajasthan",
+        "primary_use":  "Draught",
+        "traits":  [
+                       "Usually white or light grey",
+                       "Tall frame with long legs"
+                   ],
+        "source":  "https://sapplpp.nddb.coop/services/animalbreeding/geneticimprovement/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A Rajasthan cattle breed traditionally used for ploughing and transport."
+    },
+    {
+        "breed_id":  "nili_ravi",
+        "name":  "Nili Ravi",
+        "species":  "buffalo",
+        "origin":  "Historical Punjab, Pakistan; also bred in Indian Punjab",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Dark coat",
+                       "Pale markings often visible on lower legs",
+                       "Broad body"
+                   ],
+        "source":  "https://www.nddb.coop/farmer/animal-breeding/breeds/buffalo/nili-ravi",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy buffalo found on both sides of the Punjab border."
+    },
+    {
+        "breed_id":  "rathi",
+        "name":  "Rathi",
+        "species":  "cattle",
+        "origin":  "Bikaner and Sri Ganganagar, Rajasthan",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Brown coat often mottled with white",
+                       "Pronounced hump"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy breed from northwestern Rajasthan."
+    },
+    {
+        "breed_id":  "red_sindhi",
+        "name":  "Red Sindhi",
+        "species":  "cattle",
+        "origin":  "Sindh, Pakistan",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Red to dark reddish-brown coat",
+                       "Loose skin",
+                       "Drooping ears"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy breed originating in Sindh and also kept in India."
+    },
+    {
+        "breed_id":  "sahiwal",
+        "name":  "Sahiwal",
+        "species":  "cattle",
+        "origin":  "Historical Punjab; Indian breeding tract in Punjab and Rajasthan",
+        "primary_use":  "Milk",
+        "traits":  [
+                       "Reddish brown to tan coat",
+                       "Loose skin",
+                       "Drooping ears"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dairy breed from the Punjab region with a typically reddish coat."
+    },
+    {
+        "breed_id":  "tharparkar",
+        "name":  "Tharparkar",
+        "species":  "cattle",
+        "origin":  "Thar Desert region, Rajasthan and Sindh",
+        "primary_use":  "Milk and draught",
+        "traits":  [
+                       "White to light grey coat",
+                       "Darker shading on some animals",
+                       "Upward-curving horns"
+                   ],
+        "source":  "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=2",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A dual-purpose breed associated with the arid Thar region."
+    },
+    {
+        "breed_id":  "umblachery",
+        "name":  "Umblachery",
+        "species":  "cattle",
+        "origin":  "Tamil Nadu",
+        "primary_use":  "Draught",
+        "traits":  [
+                       "Adults commonly grey",
+                       "Calves often reddish-brown"
+                   ],
+        "source":  "https://sapplpp.nddb.coop/services/animalbreeding/geneticimprovement/breeds",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A Tamil Nadu breed traditionally used for agricultural work, including in wet fields."
+    },
+    {
+        "breed_id":  "vechur",
+        "name":  "Vechur",
+        "species":  "cattle",
+        "origin":  "Vechur, Kerala",
+        "primary_use":  "Milk and manure",
+        "traits":  [
+                       "Compact frame",
+                       "Coat may be light red, black, or fawn and white"
+                   ],
+        "source":  "https://nddb.coop/sites/default/files/pdfs/NDDB-Kerala_11-4-16.pdf#page=46",
+        "verified":  true,
+        "names":  {
+                      "hi":  null,
+                      "mr":  null
+                  },
+        "photo":  null,
+        "description":  "A small indigenous Kerala breed suited to household dairying."
+    }
+]

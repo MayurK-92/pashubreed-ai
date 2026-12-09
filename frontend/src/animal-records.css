@@ -1,0 +1,40 @@
+.animal-records { display: grid; gap: 14px; }
+.animal-records-header { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 3px; }
+.animal-records-header > svg { width: 54px; height: 54px; padding: 12px; border-radius: 12px; background: var(--theme-sage); color: var(--theme-leaf); }
+.animal-records-header h1 { font-size: clamp(25px, 3vw, 35px); letter-spacing: -.04em; }
+.animal-records-header p { color: var(--theme-muted); }
+.animal-records-header .button { margin-left: auto; }
+.animal-records-controls { display: grid; grid-template-columns: minmax(220px, 2fr) repeat(2,minmax(120px, 1fr)) auto; gap: 10px; padding: 12px; }
+.animal-records-controls, .animal-records-table { background: white; border: 1px solid var(--theme-line); border-radius: 14px; min-width: 0; }
+.animal-records-search { position: relative; }
+.animal-records-search svg { position: absolute; top: 50%; left: 12px; transform: translateY(-50%); }
+.animal-records-search input { width: 100%; height: 100%; padding-left: 36px; }
+.animal-records-toggle { display: flex; align-items: center; gap: 7px; font-size: 14px; }
+.animal-records-toggle input { min-height: 0; accent-color: var(--theme-leaf); }
+.animal-records-scroll { overflow-x: auto; border-radius: 14px 14px 0 0; }
+.animal-records-table table { width: 100%; min-width: 840px; border-collapse: collapse; text-align: left; font-size: 14px; }
+.animal-records-table th { background: var(--theme-sage); white-space: nowrap; }
+.animal-records-table :is(th,td) { padding: 9px 12px; border-bottom: 1px solid var(--theme-line); }
+.animal-records-table tbody tr:hover { background: var(--theme-paper); }
+.animal-records-photo { width: 82px; height: 52px; object-fit: cover; border-radius: 7px; }
+.animal-records-breed { display: inline-block; padding: 3px 8px; border-radius: 7px; background: var(--theme-sage); color: var(--theme-forest); font-weight: 600; }
+.animal-records-actions { display: flex; gap: 6px; }
+.animal-records-actions button, .animal-record-dialog header button { display: grid; place-items: center; width: 36px; min-height: 36px; padding: 0; border: 0; border-radius: 7px; background: var(--theme-sage); }
+.animal-record-dialog { width: min(94vw, 780px); max-height: 92svh; margin: auto; padding: 0; border: 1px solid var(--theme-line); border-radius: 16px; color: var(--theme-ink); }
+.animal-record-dialog::backdrop { background: #14281db3; }
+.animal-record-dialog-content { padding: clamp(12px, 3vw, 24px); }
+.animal-record-dialog header, .animal-record-dialog-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.animal-record-dialog header h2 { margin: 0; font-size: 22px; }
+.animal-record-dialog-summary { justify-content: flex-start; }
+.animal-record-dialog-summary img { width: 120px; max-width: 40%; height: 86px; }
+.animal-record-dialog-summary h3 { font-weight: 700; font-size: 20px; }
+.animal-record-dialog-facts { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.animal-record-dialog-facts :is(dt, dd) { padding: 0; border: 0; overflow-wrap: anywhere; }
+.animal-record-dialog .animal-breed-summary img { width: 100%; height: 90px; object-fit: contain; }
+.animal-records-pagination { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 10px 12px; font-size: 14px; }
+.animal-records-pagination > div { display: flex; align-items: center; gap: 8px; }
+@media (max-width: 760px) {
+  .animal-records-controls { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .animal-records-search { grid-column: 1 / -1; }
+  .animal-records-header .button { margin-left: 0; }
+}

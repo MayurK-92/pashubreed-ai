@@ -1,0 +1,45 @@
+.scan-result-main { width: min(100% - 36px, 1180px); }
+.scan-result-heading { margin-bottom: 22px; }
+.scan-result-heading h1 { font-size: clamp(24px, 3vw, 32px); letter-spacing: -.04em; }
+.scan-result-heading p { margin-top: 4px; color: var(--theme-muted); }
+.scan-result-grid { display: grid; grid-template-columns: minmax(0, 41fr) minmax(0, 59fr); gap: 22px; }
+.scan-result-grid > div { min-width: 0; }
+.scan-result-photo { position: relative; display: grid; place-items: center; aspect-ratio: 1.21; overflow: hidden; border-radius: 14px; background: var(--theme-sage); }
+.scan-result-image { position: absolute; width: 100%; height: 100%; object-fit: contain; }
+.scan-result-photo button { position: absolute; top: 10px; right: 10px; min-height: 36px; padding: 8px; border: 0; background: #14291ed9; color: white; }
+.scan-result-photo-actions, .scan-result-register { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.scan-result-photo-actions > a { flex: 1 1 150px; justify-content: center; }
+.scan-result-main :is(button, .button) { font-weight: 600; }
+.scan-result-main .solid { background: var(--theme-leaf); border-color: var(--theme-leaf); }
+.scan-result-details { display: grid; align-content: start; gap: 12px; }
+.scan-result-summary { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px; align-items: center; padding: 16px 24px; background: var(--theme-sage); border-radius: 15px; }
+.scan-result-summary h2 { font-size: clamp(26px, 3.5vw, 43px); line-height: 1.1; margin: 4px 0; overflow-wrap: anywhere; }
+.scan-result-label { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+.scan-result-label svg, .scan-result-panel h2 svg { color: var(--theme-leaf); }
+.scan-result-confidence { border-left: 1px solid var(--theme-line); padding-left: clamp(10px, 2.5vw, 32px); font-size: 13px; }
+.scan-result-confidence strong { display: block; color: var(--theme-leaf); font-size: clamp(19px, 2.7vw, 32px); }
+.scan-result-confidence progress { width: 100%; height: 9px; accent-color: var(--theme-leaf); }
+.scan-result-unsure { background: var(--theme-amber-wash); padding: 10px 14px; border-radius: 8px; }
+.scan-result-panel { margin: 0; padding: 12px 20px; border: 1px solid var(--theme-line); border-radius: 14px; background: var(--theme-surface); }
+.scan-result-panel h2 { display: flex; align-items: center; gap: 9px; font-size: 16px; margin: 0; }
+.scan-result-alternatives { list-style: none; margin: 8px 0 0; padding: 0; }
+.scan-result-alternatives li { display: flex; justify-content: space-between; padding: 5px 8px; border-top: 1px solid var(--theme-sage); font-size: 14px; }
+.scan-result-facts { margin-top: 8px; border-top: 1px solid var(--theme-sage); padding-top: 10px; font-size: 14px; }
+.scan-result-characteristics { margin-top: 12px; padding: 10px 12px; border-radius: 9px; background: var(--theme-wash); }
+.scan-result-characteristics h3 { margin: 0 0 4px; font-weight: 700; }
+.scan-result-source { display: inline-block; margin-top: 8px; font-size: 12px; }
+.scan-result-characteristics ul { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 3px 16px; padding-left: 17px; list-style: disc; }
+@media (max-width: 440px) { .scan-result-characteristics ul { grid-template-columns: 1fr; } }
+.scan-result-register { justify-content: flex-end; margin-top: 5px; }
+.scan-result-dialog { max-width: min(92vw, 760px); max-height: 92svh; margin: auto; padding: 18px; border: 1px solid var(--theme-line); border-radius: 15px; background: white; }
+.scan-result-dialog::backdrop { background: #102219ad; }
+.scan-result-dialog h2 { font-size: 21px; }
+.scan-result-dialog label { display: grid; gap: 4px; margin-bottom: 12px; }
+.scan-result-dialog form[method=dialog] { display: flex; justify-content: center; margin-top: 12px; }
+.scan-result-enlarged { display: block; max-height: 72svh; width: auto; object-fit: contain; }
+@media(max-width: 760px) {
+  .scan-result-grid { grid-template-columns: minmax(0,1fr); }
+  .scan-result-summary { padding: 12px; gap: 10px; }
+  .scan-result-panel { padding-inline: 12px; }
+  .scan-result-register button { flex: 1 1 145px; justify-content: center; }
+}

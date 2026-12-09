@@ -1,0 +1,130 @@
+{
+    "ayrshire":  {
+                     "url":  "/breed-photos/ayrshire.jpg",
+                     "credit":  "Malcolm Morley (attributed)",
+                     "license":  "Public domain",
+                     "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Ayrshire_cow.jpg",
+                     "licenseUrl":  null,
+                     "resized":  true
+                 },
+    "brown_swiss":  {
+                        "url":  "/breed-photos/brown_swiss.jpg",
+                        "credit":  "Malcolm Morley (attributed)",
+                        "license":  "Public domain",
+                        "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Brown_swiss.jpg",
+                        "licenseUrl":  null,
+                        "resized":  true
+                    },
+    "gir":  {
+                "url":  "/breed-photos/gir.jpg",
+                "credit":  "Jayan.thanal",
+                "license":  "CC BY-SA 4.0",
+                "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Gir_cow.jpg",
+                "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                "resized":  true
+            },
+    "holstein_friesian":  {
+                              "url":  "/breed-photos/holstein_friesian.jpg",
+                              "credit":  "Hayden Soloviev",
+                              "license":  "CC BY 4.0",
+                              "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg",
+                              "licenseUrl":  "https://creativecommons.org/licenses/by/4.0",
+                              "resized":  true
+                          },
+    "jaffarabadi":  {
+                        "url":  "/breed-photos/jaffarabadi.jpg",
+                        "credit":  "संतोष गोरे",
+                        "license":  "CC BY-SA 4.0",
+                        "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Jafarabadi_buffalo_in_village.jpg",
+                        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                        "resized":  true
+                    },
+    "jersey":  {
+                   "url":  "/breed-photos/jersey.jpg",
+                   "credit":  "Man vyi",
+                   "license":  "Public domain",
+                   "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Bou%C3%ABts_d%27J%C3%A8rri_%C3%8Agypte_5_J%C3%A8rri_Mai_2009.jpg",
+                   "licenseUrl":  null,
+                   "resized":  true
+               },
+    "kankrej":  {
+                    "url":  "/breed-photos/kankrej.jpg",
+                    "credit":  "Pavanaja",
+                    "license":  "CC BY-SA 3.0",
+                    "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Kankrej_01_(cropped).JPG",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                    "resized":  true
+                },
+    "murrah":  {
+                   "url":  "/breed-photos/murrah.jpg",
+                   "credit":  "Kleomarlo",
+                   "license":  "CC BY-SA 3.0",
+                   "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Murrah_buffalo.JPG",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "resized":  true
+               },
+    "nagori":  {
+                   "url":  "/breed-photos/nagori.jpg",
+                   "credit":  "Nandhiniraji",
+                   "license":  "CC BY-SA 4.0",
+                   "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Nagori.jpg",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                   "resized":  true
+               },
+    "nili_ravi":  {
+                      "url":  "/breed-photos/nili_ravi.jpg",
+                      "credit":  "Kashi Gondal",
+                      "license":  "CC BY-SA 1.0",
+                      "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Farms_in_Gujrat,_Pakistan.jpg",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/1.0",
+                      "resized":  true
+                  },
+    "rathi":  {
+                  "url":  "/breed-photos/rathi.jpg",
+                  "credit":  "Pavanaja",
+                  "license":  "CC BY-SA 3.0",
+                  "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Rathi_01.JPG",
+                  "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                  "resized":  true
+              },
+    "red_sindhi":  {
+                       "url":  "/breed-photos/red_sindhi.jpg",
+                       "credit":  "LunaticFringe97",
+                       "license":  "CC BY-SA 4.0",
+                       "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Red_Sindhi_Bull_at_Pakistan.jpg",
+                       "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                       "resized":  true
+                   },
+    "sahiwal":  {
+                    "url":  "/breed-photos/sahiwal.jpg",
+                    "credit":  "Tish Madesh",
+                    "license":  "CC0",
+                    "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Sahiwal_Cattle_in_Kenya.jpg",
+                    "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                    "resized":  true
+                },
+    "tharparkar":  {
+                       "url":  "/breed-photos/tharparkar.jpg",
+                       "credit":  "Pavanaja",
+                       "license":  "CC BY-SA 3.0",
+                       "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Tharparkar_01.JPG",
+                       "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                       "resized":  true
+                   },
+    "umblachery":  {
+                       "url":  "/breed-photos/umblachery.jpg",
+                       "credit":  "Pavanaja",
+                       "license":  "CC BY-SA 3.0",
+                       "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Amblacheri_01.JPG",
+                       "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                       "resized":  true
+                   },
+    "vechur":  {
+                   "url":  "/breed-photos/vechur.jpg",
+                   "credit":  "Apurv013",
+                   "license":  "CC0",
+                   "sourceUrl":  "https://commons.wikimedia.org/wiki/File:Vechur_Cattle_-_Bos_indicus_cattle_2.jpg",
+                   "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                   "resized":  true
+               }
+}

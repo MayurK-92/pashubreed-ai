@@ -1,0 +1,50 @@
+id,name,species,aliases
+alambadi,Alambadi,cattle,D:Alambadi
+amritmahal,Amritmahal,cattle,D:Amritmahal
+ayrshire,Ayrshire,cattle,A:ayrshire;D:Ayrshire
+banni,Banni,buffalo,C:banni;D:Banni
+bargur_buffalo,Bargur Buffalo,buffalo,C:bargur
+bargur_unresolved,Bargur Unresolved,unmapped,D:Bargur
+bhadawari,Bhadawari,buffalo,C:bhadwari;D:Bhadawari
+brown_swiss,Brown Swiss,cattle,A:brown-swiss;D:Brown_Swiss
+chhattisgarhi,Chhattisgarhi,buffalo,C:Chhattisgarhi
+chilika,Chilika,buffalo,C:chilika
+dangi,Dangi,cattle,D:Dangi
+deoni,Deoni,cattle,D:Deoni
+gir,Gir,cattle,A:gir;D:Gir
+gojri,Gojri,buffalo,C:gojri
+guernsey,Guernsey,cattle,D:Guernsey
+hallikar,Hallikar,cattle,D:Hallikar
+hariana,Hariana,cattle,D:Hariana
+holstein_friesian,Holstein Friesian,cattle,A:holstein-friesian;D:Holstein_Friesian
+jaffarabadi,Jaffarabadi,buffalo,A:jaffarabadi;C:Jaffarabadi;D:Jaffrabadi
+jersey,Jersey,cattle,A:jersey;D:Jersey
+kalahandi,Kalahandi,buffalo,C:kalahandi
+kangayam,Kangayam,cattle,D:Kangayam
+kankrej,Kankrej,cattle,A:kankrej;D:Kankrej
+kasargod,Kasargod,cattle,D:Kasargod
+kenkatha,Kenkatha,cattle,D:Kenkatha
+kherigarh,Kherigarh,cattle,D:Kherigarh
+khillari,Khillari,cattle,D:Khillari
+krishna_valley,Krishna Valley,cattle,D:Krishna_Valley
+luit,Luit,buffalo,C:luit
+malnad_gidda,Malnad Gidda,cattle,D:Malnad_gidda
+marathwada,Marathwada,buffalo,C:marathwada
+mehsana,Mehsana,buffalo,C:mehsana;D:Mehsana
+murrah,Murrah,buffalo,C:murrah;D:Murrah
+nagori,Nagori,cattle,A:nagori;D:Nagori
+nagpuri,Nagpuri,buffalo,C:nagpuri;D:Nagpuri
+nili_ravi,Nili Ravi,buffalo,A:nili-ravi;C:nili-ravi;D:Nili_Ravi
+nimari,Nimari,cattle,D:Nimari
+ongole,Ongole,cattle,D:Ongole
+pandharpuri,Pandharpuri,buffalo,C:pandharpuri
+pulikulam,Pulikulam,cattle,D:Pulikulam
+rathi,Rathi,cattle,A:rathi;D:Rathi
+red_dane,Red Dane,cattle,D:Red_Dane
+red_sindhi,Red Sindhi,cattle,A:red-sindhi;D:Red_Sindhi
+sahiwal,Sahiwal,cattle,A:sahiwal;D:Sahiwal
+surti,Surti,buffalo,C:surti;D:Surti
+tharparkar,Tharparkar,cattle,A:tharparkar;D:Tharparkar
+toda,Toda,buffalo,C:toda;D:Toda
+umblachery,Umblachery,cattle,A:umblachery;D:Umblachery
+vechur,Vechur,cattle,A:vechur;D:Vechur
